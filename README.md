@@ -311,4 +311,4 @@ Sergio Boccassini
 
 - GitHub: [boccassinisergio-afk](https://github.com/boccassinisergio-afk)
 - LinkedIn: [sergio-boccassini](https://www.linkedin.com/in/sergio-boccassini)
-- X: [@boccassini_ai](https://x.com/boccassini_ai).
+- X: [@boccassini_ai](https://x.com/boccassini_ai)
