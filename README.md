@@ -27,7 +27,7 @@ Input e output di esempio sono nella cartella `examples/` (`sample_log.txt`, `ho
 Eseguilo:
 
 ```bash
-python main.py --file examples/sample_log.txt
+python Traceweave.py --file examples/sample_log.txt
 ```
 
 Grafico del traffico orario:
@@ -88,13 +88,13 @@ pip install pandas matplotlib
 ## Utilizzo
 
 ```bash
-python main.py --file log.txt
+python Traceweave.py --file log.txt
 ```
 
 Argomenti opzionali:
 
 ```bash
-python main.py --file log.txt --export report.txt --chart hourly_chart.png
+python Traceweave.py --file log.txt --export report.txt --chart hourly_chart.png
 ```
 
 | Argomento  | Obbligatorio | Default              | Descrizione                     |
@@ -188,7 +188,7 @@ Sample input and output are in the `examples/` folder (`sample_log.txt`, `hourly
 Run it:
 
 ```bash
-python main.py --file examples/sample_log.txt
+python Traceweave.py --file examples/sample_log.txt
 ```
 
 Hourly traffic chart:
@@ -249,13 +249,13 @@ pip install pandas matplotlib
 ## Usage
 
 ```bash
-python main.py --file log.txt
+python Traceweave.py --file log.txt
 ```
 
 Optional arguments:
 
 ```bash
-python main.py --file log.txt --export report.txt --chart hourly_chart.png
+python Traceweave.py --file log.txt --export report.txt --chart hourly_chart.png
 ```
 
 | Argument   | Required | Default             | Description                     |
